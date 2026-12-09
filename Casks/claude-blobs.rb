@@ -1,6 +1,6 @@
 cask "claude-blobs" do
-  version "2.4.0"
-  sha256 "cd7cf2e87cf50e4978bb02d35b260e40fff237603052f06a7836c3c3b4798328"
+  version "2.5.0"
+  sha256 "96f769500e24228642abe2070819601c564b07ed2aafb8106e7995144ff3b781"
 
   url "https://github.com/kbrady1/ClaudeBlobs/releases/download/v#{version}/ClaudeBlobs-#{version}.dmg"
   name "ClaudeBlobs"
